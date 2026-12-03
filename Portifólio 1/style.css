@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #e8dfda;
+    font-family: 'Montserrat', sans-serif;
+    color: #211e1d;
+}
+
+
+/* MENU */
+
+header {
+    width: 100%;
+    padding: 20px 7%;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #211e1d;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #9a7567;
+}
+
+main {
+    padding: 12px 3%;
+}
+
+.texto h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    letter-spacing: -2px;
+    margin-bottom: 8px;
+}
+
+.texto p {
+    font-size: 17px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+/* CONTAINER PRINCIPAL */
+
+.principal {
+    position: relative;
+    width: 100%;
+    min-height: 850px;
+
+    border: 1px solid #a99d95;
+    padding: 30px;
+}
+
+.conteudo {
+    width: 35%;
+    padding: 10px 5px;
+}
+
+/* GALERIA DE PROJETOS */
+
+.galeria {
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 75%;
+    height: 700px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    .menu {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 10px;
+    }
+
+    main {
+        padding: 10px 15px;
+    }
+
+    .principal {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 12px;
+    }
+
+    .conteudo {
+        min-height: 240px;
+        padding: 15px 5px;
+    }
+
+    .texto h1 {
+        font-size: 42px;
+    }
+
+    .texto p {
+        font-size: 14px;
+    }
+
+    .imagem {
+        height: 300px;
+        min-height: 300px;
+    }
+    @media (max-width: 700px) {
+
+    .principal {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        height: auto;
+    }
+
+    .galeria img {
+        height: 180px;
+    }
+}
+
+}
